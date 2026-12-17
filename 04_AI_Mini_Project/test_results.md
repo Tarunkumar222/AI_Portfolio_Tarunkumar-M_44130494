@@ -1,44 +1,20 @@
 # Test Results – Marketing Campaign Performance Reporter
 
-## 1. Testing Overview
+## Manual Testing
 
-The Marketing Campaign Performance Reporter was tested to verify the correctness of its KPI calculations and handling of zero values.
+| Test Case | Expected Result | Actual Result | Status |
+|---|---|---|---|
+| Application deployment | App opens successfully | Dashboard loaded | PASS |
+| CSV upload | Valid CSV is accepted | Verified with sample CSV | PASS |
+| KPI calculation | KPIs are displayed | Verified on dashboard | PASS |
+| Data visualization | Charts are displayed | Verified on dashboard | PASS |
+| AI Executive Report | AI report is generated | Verified using Groq API | PASS |
 
-## 2. Test Cases
+## Testing Summary
 
-| Test ID | Test Description | Expected Result |
-|---|---|---|
-| TC01 | Required column validation | All required columns identified |
-| TC02 | Safe division | Correct division result |
-| TC03 | Zero denominator | N/A returned |
-| TC04 | CTR calculation | Correct CTR calculated |
-| TC05 | Conversion rate | Correct conversion rate calculated |
-| TC06 | CPC calculation | Correct cost per click calculated |
-| TC07 | CPA calculation | Correct cost per acquisition calculated |
-| TC08 | Zero clicks | N/A returned for affected KPIs |
-| TC09 | Zero conversions | N/A returned for CPA |
+- Application deployment: Verified
+- Dashboard functionality: Verified
+- CSV processing: Verified
+- AI report generation: Verified
 
-## 3. Test Execution
-
-Run the following command:
-
-```bash
-python -m unittest test_app -v
-```
-
-## 4. Actual Test Results
-
-Update this section after running the tests.
-
-- Total test cases: 9
-- Passed: [Enter actual count]
-- Failed: [Enter actual count]
-- Status: [Enter actual result]
-
-## 5. Testing Conclusion
-
-The unit tests check the core KPI calculation functions, including handling of zero denominators.
-
-Additional manual testing is required for CSV uploads, invalid data, Streamlit dashboard functionality, and Groq API report generation.
-
-Only verified test results should be reported as successful.
+Note: These are manual test results. Automated test results are reported separately.
